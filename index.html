@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enigma – šifrování</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>ENIGMA</h1>
+        <p class="tag">Jednoduchá ukázka - šifrovací stroj</p>
+    </header>
+
+    <main class="container">
+        <section class="machine">
+            <div class="panel">
+                <div class="rotors">
+                    <div class="rotor" id="rotor1">
+                        <div class="rotor-label">I</div>
+                        <div class="rotor-window" id="rotorWindow">A</div>
+                    </div>
+                    <!-- Additional rotor placeholders if desired -->
+                    <div class="rotor" id="rotor2">
+                        <div class="rotor-label">II</div>
+                        <div class="rotor-window" id="rotorWindow2">A</div>
+                    </div>
+                    <div class="rotor" id="rotor3">
+                        <div class="rotor-label">III</div>
+                        <div class="rotor-window" id="rotorWindow3">A</div>
+                    </div>
+                </div>
+
+                <div class="lampboard" id="lampboard">
+                    <!-- small lamp grid to evoke real Enigma lampboard -->
+                    <div class="lamp-row">
+                        <span class="lamp">A</span><span class="lamp">B</span><span class="lamp">C</span><span class="lamp">D</span>
+                        <span class="lamp">E</span><span class="lamp">F</span><span class="lamp">G</span><span class="lamp">H</span>
+                    </div>
+                    <div class="lamp-row">
+                        <span class="lamp">I</span><span class="lamp">J</span><span class="lamp">K</span><span class="lamp">L</span>
+                        <span class="lamp">M</span><span class="lamp">N</span><span class="lamp">O</span><span class="lamp">P</span>
+                    </div>
+                    <div class="lamp-row">
+                        <span class="lamp">Q</span><span class="lamp">R</span><span class="lamp">S</span><span class="lamp">T</span>
+                        <span class="lamp">U</span><span class="lamp">V</span><span class="lamp">W</span><span class="lamp">X</span>
+                    </div>
+                    <div class="lamp-row">
+                        <span class="lamp">Y</span><span class="lamp">Z</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Šifrovat</h2>
+            <label for="text">Text k zašifrování</label>
+            <textarea id="text" rows="4" placeholder="Zadejte text..."></textarea>
+
+            <button id="encryptBtn" class="btn primary">Zašifrovat</button>
+
+            <label for="cipher">Výstup (šifra)</label>
+            <textarea id="cipher" rows="4" readonly placeholder="Zašifrovaný text..."></textarea>
+        </section>
+
+        <section class="card">
+            <h2>Dešifrovat</h2>
+            <label for="cipherInput">Text ke dešifrování</label>
+            <textarea id="cipherInput" rows="4" placeholder="Vložte šifru..."></textarea>
+
+            <button id="decryptBtn" class="btn">Dešifrovat</button>
+
+            <label for="plainOutput">Výstup (dešifrovaný)</label>
+            <textarea id="plainOutput" rows="4" readonly placeholder="Dešifrovaný text..."></textarea>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <small>Malá ukázka šifrování. Použijte pouze ASCII písmena A–Z a mezery.</small>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
